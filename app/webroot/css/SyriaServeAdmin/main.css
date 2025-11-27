@@ -1,0 +1,111 @@
+body{
+    background: url('../../img/SyriaServeAdmin/background.png') repeat-x;
+    font-family: Arial,Helvetica,sans-serif;
+}
+
+.rtl{
+    direction: rtl;
+}
+
+.logo{
+    background: #FFF;
+    height: 50px;
+}
+
+.logo h2{
+    display: inline-block;
+    float: left;
+    margin-top: 7px;
+}
+
+.nav{
+    background: url('../../img/SyriaServeAdmin/nav-bg.png') repeat-x;
+    height: 50px;
+}
+
+.body-content{
+    background: #FFF;
+    min-height: 1000px;
+}
+
+.menu-header{
+  background: url('../../img/SyriaServeAdmin/nav-bg.png') repeat-x center;
+  border-radius: 10px 10px 0 0;
+  height: 35px;
+  margin-top: 30px;
+}
+
+.menu{
+    margin-bottom: 30px;
+}
+
+.menu-header h3{
+    color: #FFF;
+    padding-top: 5px;
+}
+
+.list-item{
+    border-bottom: 1px dotted #E1E1E1;
+    padding: 10px 0;
+    background: url('../../img/SyriaServeAdmin/arrow-black.png') no-repeat 95% 50%;
+}
+
+.list-item a{
+    padding-right: 35px;
+    font-size: 14pt;
+}
+
+.panel{
+    margin-top: 20px;
+}
+
+.new a{
+    color: #FFF;
+}
+
+#mnu-btn{
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    z-index: 999;
+    border-radius: 50%;
+    margin: 5px;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+}
+
+#main-nav {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 280px;
+    height: 500px;
+    background: rgba(26,140,202,.9);
+    z-index: 1000;
+    display: none;
+    margin: 5px;
+    box-shadow: 0 0 5px;
+    border-radius: 5px;
+    color: #fff;
+    border-radius: 3em 0 0 3em;
+}
+
+#close {
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    border-radius: 50%;
+    margin: 5px;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+}
+
+.my-hr {
+    margin: 10px 0;
+    height: 1px;
+    border: none;
+    background: linear-gradient(to right, transparent, #fff, transparent);
+}

@@ -1,0 +1,15 @@
+.fa {
+   padding-left: 5px; 
+}
+
+a>.fa-pencil-square-o {
+    color: #00f !important;
+}
+
+a>.fa-times {
+    color: #f00 !important;
+}
+
+a>.fa-arrows {
+    color: #f80 !important;
+}

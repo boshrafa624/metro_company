@@ -1,0 +1,2 @@
+msgid "diriction"
+msgstr "ltr"
