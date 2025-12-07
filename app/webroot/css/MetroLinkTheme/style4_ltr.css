@@ -11,16 +11,16 @@ Text Domain: Vento
 */
 /* TABLE OF CONTENTS
 1.	Body
-2.	Layout 
+2.	Layout
 3.	Header
-4.	Navigation 
+4.	Navigation
 5.	Store messages
 6.  Product Details
-7.	Rating 
+7.	Rating
 8.	Price & Flip 3D
-9.	New & Sale Label 
+9.	New & Sale Label
 10.	Featured Popular Products
-11.	Breadcrumbs 
+11.	Breadcrumbs
 12.	Category Page
 13.	Sliders
 14.	Blog-post
@@ -1276,8 +1276,7 @@ nav {
 	text-decoration: none;
 	color: #aaa;
 }
-#nav li a span {
-}
+
 #nav li ul a span { font-size:12px;
 }
 /* 1st level only
@@ -3289,7 +3288,7 @@ a.tooltip:hover span:after {
 /* Special price */
 .special-price {
 	margin: 0;
-	padding: 3px 0; 
+	padding: 3px 0;
 	display: inline;
 }
 .special-price .price {
@@ -11718,7 +11717,7 @@ ul.contact-info li.last {
 	float: left;
 	margin-right: 3px;
 	margin-top: 0;
-	margin-bottom: 5px; 
+	margin-bottom: 5px;
 }
 #container_form_news2 input[type="submit"] {
 	cursor: pointer;
@@ -13494,7 +13493,7 @@ a.button.wishlist {
       background-color: #0056b3;
     }
 
-    /* ÇáÞÇÆãÉ */
+    /* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ */
     .floating-menu216 {
       position: fixed;
       bottom: 90px;
