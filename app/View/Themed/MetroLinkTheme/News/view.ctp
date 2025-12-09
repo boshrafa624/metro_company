@@ -19,7 +19,7 @@
         <article class="col-main">
           <div class="page-title">
             <h2><?php echo $news['News']['name'];?></h2>
-          </div> 
+          </div>
           <div class="blog-wrapper" id="main">
           <div class="site-content" id="primary">
             <div role="main" id="content">
@@ -27,7 +27,7 @@
                 <!--blog_entry-header clearfix-->
                 <div class="entry-content">
                   <div class="featured-thumb"><a href="#">
-                  <?php if (!empty($news['News']['image'])) { 
+                  <?php if (!empty($news['News']['image'])) {
                         echo $this->Html->image('/img/news/'.$news['News']['image'][0].'/'.$news['News']['image'][1],array('alt' => $news['News']['name']));
                     }
                     ?>
@@ -41,13 +41,12 @@
               </article>
             </div>
           </div>
-        </div>  
+        </div>
         </article>
       </div>
       <!--	///*///======    End Col Main  ========= //*/// -->
       <?php echo $this->element('sidebar'); ?>
-      <!--	///*///======    End Main Container  ========= //*/// --> 
+      <!--	///*///======    End Main Container  ========= //*/// -->
     </div>
   </div>
 </section>
-    

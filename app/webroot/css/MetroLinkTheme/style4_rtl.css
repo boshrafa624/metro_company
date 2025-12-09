@@ -1425,7 +1425,8 @@ nav {
 
 .nav-inner {
 	height: 61px;
-	margin: auto 15px;
+	width: 100%;
+	margin: auto 0px;
 	background: #ffffff;
 	border-top: 1px solid #ededed;
 	/* border-bottom: 3px solid #eb1a1a; */
