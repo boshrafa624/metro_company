@@ -9,20 +9,12 @@
 						foreach ($photoSlider as $attachment):  ?>
 							<li class="slide">
 								<p><a href="<?php if (!empty($attachment['Album']['url'])) {
-															echo $attachment['Album']['url'];
-														} else {
-															echo '#';
-														} ?>"> <img src="<?php echo $this->Html->url('/img/albums/' . $attachment['Album']['path'][0] . '/' . $attachment['Album']['path'][1]); ?>" alt="<?php echo $attachment['Album']['name']; ?>"></a></p>
-								<div class="caption light1 top-right">
-									<div class="caption-inner">
-										<p class="heading"><?php echo $attachment['Album']['name']; ?></p>
-										<p class="heading1"><?php echo $attachment['Album']['discription']; ?></p>
-										<?php if (!empty($attachment['Album']['url'])) { ?>
-											<p class="intro-btn"><a href="<?php echo $attachment['Album']['url'] ?>" title="<?php echo __('Read more'); ?>"><?php echo __('Read more'); ?></a> </p>
-										<?php } ?>
-									</div>
-								</div>
+												echo $attachment['Album']['url'];
+											} else {
+												echo '#';
+											} ?>"> <img src="<?php echo $this->Html->url('/img/albums/' . $attachment['Album']['path'][0] . '/' . $attachment['Album']['path'][1]); ?>" alt="<?php echo $attachment['Album']['name']; ?>"></a></p>
 							</li>
+
 						<?php endforeach; ?>
 					</ul>
 					<a href="#" id="home-slides-prev" class="backward browse-button">previous</a> <a href="#" id="home-slides-next" class="forward browse-button">next</a>
