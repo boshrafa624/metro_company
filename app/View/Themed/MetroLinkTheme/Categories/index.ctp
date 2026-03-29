@@ -132,7 +132,7 @@
 						<ul class="products-grid">
 							<?php foreach ($products as $product): ?>
 								<li class="item col-lg-4 col-md-3 col-sm-4 col-xs-12">
-									<div class="item-inner">
+									<div class="item-inner" id="item-inner1">
 										<div class="product-block">
 											<div class="product-image"> <a href="<?php echo $this->Html->url(array('controller' => 'Products', 'action' => 'view', $product['Product']['id'], 'lang' => $currentLanguage)) ?>">
 													<figure class="product-display">

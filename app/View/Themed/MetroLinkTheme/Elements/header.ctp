@@ -10,9 +10,9 @@
 		margin: 0 3px
 	}
 
-	#navBar {
-		background-color: blue;
-	}
+	/* #navBar {
+		background-color: ;
+	} */
 </style>
 <header>
 	<div class="top-links">
@@ -115,11 +115,11 @@
 					<li class="level0 parent drop-menu" <?php if (strtolower($this->request->params['controller']) == 'categories' || strtolower($this->request->params['controller']) == 'products') {
 															echo 'id="current-page"';
 														} ?>> <a class="level-top" href="<?php echo $this->Html->url(array(
-																																	'controller' => 'categories',
-																																	'action' => 'index',
-																																	$currentLanguage,
-																																	'lang' => $currentLanguage
-																																)); ?>"> <span><?php echo __('Our Products'); ?></span> </a>
+																								'controller' => 'categories',
+																								'action' => 'index',
+																								$currentLanguage,
+																								'lang' => $currentLanguage
+																							)); ?>"> <span><?php echo __('Our Products'); ?></span> </a>
 						<ul class="level1">
 							<?php
 							$i = 0;

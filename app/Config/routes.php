@@ -34,10 +34,10 @@
         $locale.=$break.$lang[$allLang->alias]['code'];
     }
     $locale = substr($locale,1);
-    
+
 	Router::connect('/', array('controller' => 'pages', 'action' => 'home'));
     Router::connect('/:lang', array('controller' => 'pages', 'action' => 'home'),array('lang' => $locale));
-    
+
     Router::connect('/:lang/:controller/:action/*', array(),array('lang' => $locale));
 
 /**
